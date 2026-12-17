@@ -212,6 +212,8 @@ Key paradigms include **(1)** entropy minimization for confident predictions, **
 | 2 | [Contrastive Test-Time Adaptation](https://arxiv.org/abs/2204.10377) | `CVPR 2022` |
 | 3 | [Continual Test-time Domain Adaptation via Dynamic Sample Selection](https://arxiv.org/abs/2310.03335) | `CVPR 2024` |
 | 4 | [Less is More: Pseudo-Label Filtering for Continual Test-Time Adaptation](https://arxiv.org/abs/2406.02609) | `arXiv 2024` |
+| 5 | [Controlling Temporal Pseudo-Label Marginals for Stable Online Test-Time Adaptation](https://arxiv.org/abs/2611.12242) | `NeurIPS 2026` |
+
 
 </details>
 
